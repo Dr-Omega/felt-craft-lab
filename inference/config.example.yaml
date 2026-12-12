@@ -1,0 +1,13 @@
+toolkit: /workspace/feltcraft/ai-toolkit
+hf_home: /workspace/feltcraft/hf_cache
+model_root: /model/ModelScope/Comfy-Org/MiniMax-H3-Image
+dit: diffusion_models/minimax_h3_image_pruned_int8_convrot.safetensors
+text_encoder: text_encoders/qwen3vl_32b_minimax_h3_nvfp4_awq.safetensors
+video_vae: vae/minimax_h3_image_vae_fp16.safetensors
+lora_root: /workspace/feltcraft/outputs/feltcraft_h3_image_smoke_v1
+loras:
+  feltcraft-smoke-step50: feltcraft_h3_image_smoke_v1_000000050.safetensors
+  # Confirm final training step before GPU acceptance.
+  feltcraft-smoke-step100: feltcraft_h3_image_smoke_v1.safetensors
+max_waiting: 2
+wait_seconds: 120
